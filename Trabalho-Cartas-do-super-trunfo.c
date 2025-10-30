@@ -15,7 +15,7 @@ int main() {
     float pib1 = 3450000000.0;
     float pib2 = 44262.66;
     int pontos1 = 30;
-    int pontos2 = 54;
+    int pontos2 = 55;
 
     printf("Digite a cidade:\n");
     fgets(cidade1, sizeof(cidade1), stdin);
